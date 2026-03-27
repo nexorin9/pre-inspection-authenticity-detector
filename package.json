@@ -1,0 +1,30 @@
+{
+  "name": "pre-inspection-authenticity-detector",
+  "version": "1.0.0",
+  "description": "评审前数据美化检测器 - 用统计过程控制（SPC）+ 时间序列异常检测，自动识别医院质控指标在等级评审/飞行检查前的统计异常美化模式",
+  "main": "run.py",
+  "bin": {
+    "pre-inspection-detector": "./bin/cli.js"
+  },
+  "scripts": {
+    "analyze": "node bin/cli.js",
+    "analyze:demo": "node bin/cli.js --demo",
+    "test": "echo \"Run Python tests: pytest\" && pytest -v src/"
+  },
+  "keywords": [
+    "hospital",
+    "quality-control",
+    "spc",
+    "inspection",
+    "data-authenticity"
+  ],
+  "author": "Hospital Quality Control Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2"
+  }
+}

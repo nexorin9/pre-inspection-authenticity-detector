@@ -1,0 +1,58 @@
+# Environment
+.env
+venv/
+.venv/
+env/
+
+# Dependencies
+node_modules/
+
+# Data and logs
+# Note: Example data file (sample_data.csv) is committed
+# as part of the project. Do NOT add real patient data to this directory.
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Linting
+.ruff_cache/
+.mypy_cache/
+.pylint_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+output/
+*.tmp
+*.temp
+temp/
+
+# Round metadata (not project files)
+score.json

@@ -1,0 +1,16 @@
+# Ruff 配置文件
+# 用于 Python 代码质量检查
+
+line-length = 120
+target-version = "py39"
+
+[lint]
+select = ["E", "F", "W", "I", "UP", "C4"]
+ignore = [
+    "E501",  # line too long
+    "B904",  # exception handling style
+    "N806",  # variable naming in function
+]
+
+[lint.isort]
+known-first-party = ["src"]
